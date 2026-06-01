@@ -34,14 +34,20 @@ Full-stack authentication system built with the PERN stack as a personal learnin
 ### Installation
 
 Clone the repository
+```bash
 git clone https://github.com/Maulan10/pern-login-register.git
+```
 
 Backend
+```bash
 cd backend
 npm install
-npm start
+npm run dev
+```
 
 Frontend
+```bash
 cd frontend
 npm install
 npm run dev
+```
